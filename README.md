@@ -1,28 +1,39 @@
-- 👋 Hi, I’m @aman12102,a dedicated learner in the realm of computer engineering.
-- 👀 I’m interested in delving into the intricate world of artificial intelligence and software development and contribute meaningfully to the technological landscape
-- 🌱 I’m currently learning the nuances of programming languages, algorithms, and system design.
-- 💞️ I’m looking to collaborate on innovative projects that challenge conventional boundaries, foster creativity, and drive technological advancement.
-- 📫 How to reach me feel free to connect via email at amanharunsheikh@gmail.com, where I am eager to engage in discussions and explore potential collaborations.
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact:  I have a passion for photography and find solace in capturing moments that reflect the beauty of the world around us.
+# Hi, I'm Aman Sheikh
 
-## 🚀 Projects
+**Data Analyst | SQL, Python, Power BI, Generative AI** | Nagpur, India
 
-### Data analytics
-| Project | What it does | Tools |
+B.Tech 2026 graduate with 8 months as a Data Analyst Intern at Clustor Computing, working on SQL analysis,
+Power BI dashboards, data-quality checks and reporting automation.
+
+📫 [amanharunsheikh@gmail.com](mailto:amanharunsheikh@gmail.com)
+
+## ⭐ Featured projects
+
+### [Customer Churn & Retention](https://github.com/aman12102/customer-churn-analytics)
+**Who leaves, and whom should we contact first?** Real UCI telecom data, 3,150 customers.
+Customers who complained churned at 83%, against 10% for the rest. A decision tree found 89% of churners,
+with 55% precision (cross-validation).
+
+### [Revenue Drop Investigator](https://github.com/aman12102/revenue-drop-investigator)
+**Why did revenue fall?** Splits the change into volume, mix and price, with MySQL, cohort analysis
+and a Streamlit dashboard. Simulated data.
+
+### [Agentic AI Projects](https://github.com/aman12102/agentic-ai-projects)
+A LangGraph SQL analyst that needs human approval before running a query, and a CrewAI data-quality
+workflow. Tested with stand-in models.
+
+## More projects
+| Project | What it does | Data |
 |---|---|---|
-| [Sales & Revenue Analytics](https://github.com/aman12102/sales-revenue-analytics) | Analyses sales performance on a star schema (synthetic data) | PostgreSQL, Excel, Python |
-| [Customer Churn & Retention](https://github.com/aman12102/customer-churn-analytics) | Finds which telecom customers leave and whom to contact first (real UCI data) | SQL, Python, churn models |
-| [Revenue Drop Investigator](https://github.com/aman12102/revenue-drop-investigator) | Splits a revenue fall into volume, mix and price effects (synthetic data) | Python, SQL, Streamlit |
-| [Stock Anomaly Detection](https://github.com/aman12102/stock-anomaly-detection) | Flags unusual trading days in historical GOOG prices | Python, Z-score, Isolation Forest |
+| [Sales & Revenue Analytics](https://github.com/aman12102/sales-revenue-analytics) | Star schema, PostgreSQL, Excel reconciliation | Synthetic |
+| [Stock Anomaly Detection](https://github.com/aman12102/stock-anomaly-detection) | Unusual trading days with z-score and Isolation Forest | GOOG prices |
+| [AI Business Insights](https://github.com/aman12102/ai-business-insights) | KPI app with checked AI summaries (live model not yet tested) | Synthetic |
 
-### AI applications
-| Project | What it does | Tools |
-|---|---|---|
-| [Agentic AI Projects](https://github.com/aman12102/agentic-ai-projects) | A SQL analyst assistant and a data quality workflow (tested with stand-in models) | LangGraph, CrewAI, ChromaDB |
-| [AI Business Insights](https://github.com/aman12102/ai-business-insights) | Checks sales data and writes summaries with code-inserted figures (not yet measured with a real model) | Python, Streamlit |
+## 🛠️ Skills
+- **SQL:** MySQL, PostgreSQL, SQL Server, CTEs, window functions
+- **BI:** Power BI, DAX, Power Query, star schema, Row-Level Security
+- **Python:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Streamlit
+- **AI:** LangGraph, LangChain, CrewAI, RAG, ChromaDB
+- **Excel:** PivotTables, XLOOKUP, INDEX-MATCH, MIS reporting
 
-<!---
-aman12102/aman12102 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+📷 Outside work, I enjoy photography.
